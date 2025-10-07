@@ -1,0 +1,198 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: black;
+    font-family: 'Chakra Petch', sans-serif;
+    color: #fff;
+    padding: 20px;
+  }
+  
+  .conteneur {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+  
+  /* HEADER */
+  header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  
+  .photo-profil img {
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .titre h1 {
+    font-size: 2.5rem;
+    color: #9D2719;
+  }
+  
+  .titre h2 {
+    font-size: 1.3rem;
+    color: #ededed;
+    margin-top: 10px;
+  }
+  
+  /* GRILLE */
+  .grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+  }
+  
+  /* BOITES */
+  .box {
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 200px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .rouge {
+    background-color: #9D2719;
+    color: white;
+  }
+  
+  .bleu {
+    background-color: #154084;
+    color: white;
+  }
+  
+  .blanc {
+    background-color: #f4f4f4;
+    color: #222;
+  }
+  
+  .box h3 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+  }
+  
+  /* LISTES */
+  .box ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .box ul li {
+    margin-bottom: 8px;
+  }
+  
+  /* FOOTER */
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    padding-bottom: 60px;
+  }
+  
+  .btn {
+    background: #9D2719;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+  
+  .btn:hover {
+    background: white;
+    color: #9D2719;
+  }
+  
+  .retour {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .retour a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+  }
+  
+  .retour a:hover {
+    color: #9D2719;
+    background-color: #444;
+  }
+  
+
+  /* VERSION MOBILE */
+@media screen and (max-width: 768px) {
+
+  body {
+    padding: 10px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .photo-profil img {
+    width: 150px;
+  }
+
+  .titre h1 {
+    font-size: 1.8rem;
+  }
+
+  .titre h2 {
+    font-size: 1.1rem;
+  }
+
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+  .box {
+    padding: 20px;
+    min-height: auto;
+  }
+
+  .box h3 {
+    font-size: 1.1rem;
+  }
+
+  .box ul li {
+    font-size: 0.95rem;
+  }
+
+  footer {
+    margin-top: 30px;
+    padding-bottom: 80px;
+  }
+
+  .btn {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+
+  .retour {
+    bottom: 10px;
+  }
+
+  .retour a {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}

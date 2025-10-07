@@ -1,0 +1,161 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    font-family: 'Chakra Petch', sans-serif;
+    color: #fff;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header .title h1 {
+    font-size: 2.5rem;
+    color: #154084;
+}
+
+header .title h2 {
+    font-size: 1.3rem;
+    color: #ededed;
+    margin-top: 10px;
+}
+
+/* GRID LAYOUT */
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+}
+
+/* BOXES */
+.box {
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 200px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.yellow {
+    background-color: #D7B418;
+    color: white;
+}
+
+.blue {
+    background-color: #154084;
+    color: white;
+}
+
+.white {
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.box h3 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+/* LISTES */
+.box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.box ul li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    padding-bottom: 60px; /* Espace supplémentaire en bas */
+}
+
+footer .back-home {
+    position: absolute;
+    bottom: 5px; /* Positionner le lien à 20px du bas */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+footer .back-home a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+footer .back-home a:hover {
+    color: #154084;
+    background-color: #444;
+}
+
+/* RESPONSIVE MOBILE */
+@media screen and (max-width: 768px) {
+  
+    body {
+      padding: 10px;
+    }
+  
+    header {
+      padding: 0 10px;
+    }
+  
+    header .title h1 {
+      font-size: 1.8rem;
+    }
+  
+    header .title h2 {
+      font-size: 1.1rem;
+    }
+  
+    .grille {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  
+    .box {
+      padding: 20px;
+      min-height: auto;
+    }
+  
+    .box h3 {
+      font-size: 1.1rem;
+    }
+  
+    .box ul li {
+      font-size: 0.95rem;
+    }
+  
+    footer {
+      margin-top: 30px;
+      padding-bottom: 80px;
+    }
+  
+    footer .back-home a {
+      font-size: 0.9rem;
+      padding: 8px 16px;
+    }
+  }
+  
